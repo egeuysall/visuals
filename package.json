@@ -34,11 +34,11 @@
     "tsx": "^4.20.0",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3",
-    "vitest": "^4.1.10",
+    "vitest": "^4.1.11",
     "convex": "^1.43.0"
   },
   "dependencies": {
     "@runto/protocol": "workspace:*",
-    "zod": "^4.4.3"
+    "zod": "^4.6.6"
   }
 }
